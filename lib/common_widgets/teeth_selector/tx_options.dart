@@ -41,7 +41,7 @@ final List<TxOption> txOptions = [
       'filling', DentalIcons.filling, Color(0xFF0000FF), StateType.both),
   TxOption('pulpotomy', DentalIcons.pulpotomy, ColorsDictionary.c03,
       StateType.treatment),
-  TxOption('caries', DentalIcons.caries, color(0xFFFF0000), StateType.state),
+  TxOption('caries', DentalIcons.caries, Color(0xFFFF0000), StateType.state),
   TxOption('rCT', DentalIcons.rct, ColorsDictionary.c04, StateType.both),
   TxOption('fractured', DentalIcons.fractured, ColorsDictionary.c05,
       StateType.state),
